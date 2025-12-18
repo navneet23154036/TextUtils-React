@@ -1,4 +1,4 @@
-.App {
+ .App {
   text-align: center;
 }
 
@@ -36,3 +36,79 @@
     transform: rotate(360deg);
   }
 }
+
+.blank{
+  color: rgb(32, 8, 246);
+}
+textarea {
+  resize: none;
+}
+
+mark {
+  background-color: #facc15;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+@media (max-width: 576px) {
+  h2 {
+    font-size: 1.2rem;
+  }
+}
+     button {
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .card {
+    animation: fadeIn 0.4s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    }
+
+    mark {
+    background-color: #facc15;
+    padding: 2px 4px;
+    border-radius: 4px;
+    }
+body, #root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+footer {
+    
+  margin-top: auto;
+}
+footer a:hover {
+  opacity: 0.75;
+  transform: translateY(-2px);
+  transition: 0.2s ease;
+}
+.accordion-button {
+  font-weight: 600;
+}
+
+.accordion-button:not(.collapsed) {
+  box-shadow: none;
+}
+
+.accordion-body {
+  line-height: 1.6;
+}
+
+
